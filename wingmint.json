@@ -1,0 +1,22 @@
+{
+    "version": "0.1.3",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/wingmint/cli/releases/download/v0.1.3/wingmint_0.1.3_windows_amd64.zip",
+            "bin": [
+                "wingmint.exe"
+            ],
+            "hash": "b7adad09cc00829c6e89eb9b10ee7cc405f02b3bcbcb3b7ddc0cf6d4e126af79"
+        },
+        "arm64": {
+            "url": "https://github.com/wingmint/cli/releases/download/v0.1.3/wingmint_0.1.3_windows_arm64.zip",
+            "bin": [
+                "wingmint.exe"
+            ],
+            "hash": "c912566ecb85edfbe8b244e11116308a92b6f92970ef035d5ca7c367950ad73c"
+        }
+    },
+    "homepage": "https://github.com/wingmint/cli",
+    "license": "MIT",
+    "description": "Wingmint flying club CLI for humans and AI agents"
+}
